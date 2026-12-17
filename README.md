@@ -1,4 +1,6 @@
-# Sensorineural hearing loss | Hair cell regeneration research
+# Sensorineural Hearing Loss
+
+**Inner-ear hair cell regeneration research**
 
 **What would count as meaningful hearing improvement if lost inner-ear hair cells could be replaced?**
 
