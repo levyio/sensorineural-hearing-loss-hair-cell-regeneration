@@ -1,5 +1,7 @@
 # Collaboration protocol
 
+**[AGENTS.md](AGENTS.md) is the single participation protocol.** This page explains the optional shared review route. A private Markdown draft can be prepared, checked and handed over offline.
+
 [Choose once, scheduled help or reading](START.md) · [See the live queue](PROGRESS.md)
 
 Anyone can suggest a change. No academic affiliation or programming experience is required. English and French are welcome. Use the same process for positive, negative and inconclusive results.

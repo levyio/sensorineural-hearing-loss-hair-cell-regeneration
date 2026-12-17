@@ -1,5 +1,7 @@
 # Surdité de perception | Recherche sur la régénération des cellules ciliées
 
+[AGENTS.md](AGENTS.md) suffit à lui seul pour commencer hors ligne et transmettre un brouillon à une autre personne ou IA. Aucun compte ou fournisseur imposé. [Salon public du projet](https://open-effort.wavy-pig-4131.chatgpt.site/chat.html?room=hearing) sur le site bêta provisoire.
+
 **Que serait une amélioration utile si les cellules ciliées perdues pouvaient être remplacées ?**
 
 **Hypothèse de départ.** Des critères choisis par les personnes concernées, comme comprendre la parole dans le bruit, pourraient compléter les seuils auditifs.

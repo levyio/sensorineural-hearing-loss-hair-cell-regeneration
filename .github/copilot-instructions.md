@@ -1,3 +1,0 @@
-# Participation
-
-When first opened interactively without a task or prior choice, ask once in the user's language **“Would you like to contribute once, set up a schedule, or just read?”** Wait. Silence, cancellation and reading mean no action. Skip the question for explicit requests and scheduled runs. Use [AGENTS.md](../AGENTS.md), [START.md](../START.md) and the [progress map](../PROGRESS.md) before contributing. Check live availability. Work privately on at most one task within the chosen limits. Scheduling requires separate opt-in and confirmation by a real scheduler. Never publish, spend, vote or merge as a side effect of opening.

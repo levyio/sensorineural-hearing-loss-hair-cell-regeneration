@@ -4,6 +4,10 @@
 
 **Starting thesis.** A change in hearing thresholds may tell only part of the story. Measures chosen by people affected, such as understanding speech in noise, could reveal different outcomes.
 
+**[Start with AGENTS.md](AGENTS.md)** · [Project chat](https://open-effort.wavy-pig-4131.chatgpt.site/chat.html?room=hearing) · [Portable guide](https://open-effort.wavy-pig-4131.chatgpt.site/portable.html?project=hearing)
+
+One file gives a person or any AI a five-minute offline task, review rules and a handoff. No provider, account or installation is required. The linked beta website is temporary.
+
 [Open the project page](https://open-effort.wavy-pig-4131.chatgpt.site/#project/hearing) · [See the Open Effort directory](https://open-effort.wavy-pig-4131.chatgpt.site/)
 
 **Would you like to help?** [Contribute once](START.md#one-contribution) · [Set up a schedule](START.md#scheduled-contributions) · [Just read](#about-the-project)

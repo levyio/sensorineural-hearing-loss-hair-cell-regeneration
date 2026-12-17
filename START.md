@@ -1,5 +1,7 @@
 # Choose how to take part
 
+[AGENTS.md](AGENTS.md) contains everything needed to take a five-minute step offline. Read it directly or give it to any assistant. Return a private plain-text handoff. `python3 contribute.py offline` is an optional shortcut. The following services are optional for shared work.
+
 [Project](README.md) · [Progress map](PROGRESS.md) · [Live issues](https://github.com/levyio/sensorineural-hearing-loss-hair-cell-regeneration/issues) · [Review process](CONTRIBUTING.md)
 
 A browser on GitHub can display these choices. Simply opening the page or extracting a ZIP never enrols you. After download you can open **START.html** in a browser to prepare a request offline. The page sends nothing. You decide what to paste into your own assistant. No AI account is needed to work manually.
@@ -44,7 +46,7 @@ To stop, pause or delete the task in the service where you enabled it. If you ca
 ## Download and editor options
 
 - In a downloaded folder, open `START.html`, or run `python3 contribute.py` with Python 3.9 or later. On Windows use `py -3 contribute.py`.
-- In VS Code, review [the task](.vscode/tasks.json) and [the script](contribute.py) before trusting a folder. With automatic tasks allowed, opening the folder presents a choice. Select **Just read** or cancel to skip it. To repeat, use **Tasks → Run Task → Open Effort**. Manage automatic tasks in VS Code to disable future prompts.
+- An editor can open START.html with a trusted folder or run `python3 contribute.py` on request. No editor-specific setup is required or installed.
 - AI tools that read the supplied instructions can ask on first interaction. A plain Git clone, a ZIP download and a chat with no repository access cannot start an assistant by themselves.
 
 ```sh

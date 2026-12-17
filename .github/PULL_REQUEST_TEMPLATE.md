@@ -12,3 +12,4 @@ Include failures, sources, AI assistance, conflicts, remaining questions and ind
 - [ ] I have excluded private information and unsupported medical advice.
 - [ ] I have recorded checks and limitations, including accessibility where relevant.
 - [ ] I have stated my preferred public credit or asked to remain anonymous.
+- [ ] A new participant can still contribute and hand off offline using AGENTS.md alone. No vendor-specific agent files or mandatory operator were added.

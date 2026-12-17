@@ -41,14 +41,36 @@ class Participation(unittest.TestCase):
     def choose(self, **kwargs):
         return app.choose(fetch=self.get, now=NOW, **kwargs)
 
-    def test_map_and_editor(self):
+    def test_map_and_portable_guide(self):
         rows = list(app.progress((BASE / "PROGRESS.md").read_text(encoding="utf-8")))
         self.assertEqual(len(rows), len({r[0] for r in rows}))
-        task = json.loads((BASE / ".vscode/tasks.json").read_text())
-        self.assertEqual(task["inputs"][0]["default"], "none")
-        self.assertEqual(task["tasks"][0]["runOptions"]["runOn"], "folderOpen")
-        self.assertEqual({o["value"] for o in task["inputs"][0]["options"]},
-                         {"once", "schedule", "none"})
+        guide = (BASE / "AGENTS.md").read_text(encoding="utf-8")
+        for heading in ("Question", "Starting thesis", "Independence", "Participation",
+                        "One offline step", "Work map", "Coordination", "Handoff", "Review"):
+            self.assertIn("## " + heading + "\n", guide)
+        for number, *_ in rows:
+            self.assertIn(f"- #{number} · ", guide)
+        for vendor in ("CLAUDE.md", "GEMINI.md", ".github/copilot-instructions.md"):
+            self.assertFalse((BASE / vendor).exists())
+
+    def test_offline_handoff(self):
+        with patch.object(app, "urlopen", side_effect=AssertionError("network")), \
+                patch("sys.stdout", new_callable=io.StringIO) as out:
+            self.assertEqual(app.main(["offline", "--json"]), 0)
+            result = json.loads(out.getvalue())
+            self.assertFalse(result["live_verified"])
+            self.assertIn("5 minutes", result["step"])
+            self.assertIn("next step", result["handoff"])
+
+    def test_agent_selects_one_and_skips_private_drafts(self):
+        with patch.object(app, "urlopen", side_effect=AssertionError("network")):
+            first = app.next_packet("any", 15, offline=True)
+            nxt = app.next_packet("any", 15, offline=True, previous={first["id"]})
+            self.assertNotEqual(first['id'], nxt['id'])
+            self.assertFalse(first["public_write"])
+            self.assertIn("## Handoff", first["guide"])
+            self.assertEqual(app.next_packet("unknown", 1, offline=True)["status"], "no_match")
+        self.assertEqual(app.choose(fetch=self.get,skip={app.REPO+"#1"})["skill"], "language")
 
     def test_budget_and_order(self):
         self.assertEqual(self.choose()["skill"], "software")
