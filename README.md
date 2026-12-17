@@ -4,6 +4,8 @@
 
 **Research draft · Independent review pending**
 
+[First public revision and checksums](PUBLICATION.md) · [Download the current files](https://github.com/levyio/sensorineural-hearing-loss-hair-cell-regeneration/archive/refs/heads/main.zip)
+
 Inner-ear hair cells turn sound vibrations into signals and help amplify quiet sounds. This project tracks whether lost cochlear hair cells can be replaced and whether that replacement could restore hearing. The initial focus is loss associated with age or noise.
 
 **Start with the [evidence map](EVIDENCE.md) and [research questions](RESEARCH.md).** The project summarises published work. It offers no treatment, recruitment or laboratory procedure.
@@ -27,8 +29,13 @@ From this folder, run `python3 check.py` with Python 3.9 or later. It compares t
 
 ## Work together
 
-Open an issue with one observation or question. No code or personal medical information is needed. The [collaboration protocol](CONTRIBUTING.md) covers independent review, reproducibility, disclosure, disagreement and credit. [Draft history](DRAFT.md) records how this starting material was prepared.
+[Propose a check or correction](https://github.com/levyio/sensorineural-hearing-loss-hair-cell-regeneration/issues/new?template=proposal.md) or [report an accessibility problem](https://github.com/levyio/sensorineural-hearing-loss-hair-cell-regeneration/issues/new?template=access.md). No code or personal medical information is needed. The [collaboration protocol](CONTRIBUTING.md) covers independent review, reproducibility, disclosure, disagreement and credit. [Draft history](DRAFT.md) records how this starting material was prepared.
 
 ## Open use
 
 Original articles and data summaries use CC BY-SA 4.0. Code uses GPLv3 only. See the [licence map](LICENSE). The project charges no royalties. Third-party patents may exist. [Read the patent review leads](PATENTS.md) before considering implementation.
+
+## Related open projects
+
+- [Smart glasses for macular degeneration](https://github.com/levyio/macular-degeneration-smart-glasses)
+- [Cell replacement for retinal degeneration](https://github.com/levyio/retinal-degeneration-cell-replacement)
