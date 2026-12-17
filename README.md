@@ -1,6 +1,12 @@
 # Sensorineural hearing loss | Hair cell regeneration research
 
+**Would you like to help?** [Contribute once](START.md#one-contribution) · [Set up a schedule](START.md#scheduled-contributions) · [Just read](#about-the-project)
+
+[Progress map](PROGRESS.md) · [Open Effort directory](https://github.com/levyio/open-effort) · After downloading, open **START.html** for the three choices. Nothing is scheduled by default.
+
 [Français](FR.md) · [How to contribute](CONTRIBUTING.md) · [Evidence](EVIDENCE.md) · [Patents and open access](PATENTS.md)
+
+## About the project
 
 **Research draft · Independent review pending**
 

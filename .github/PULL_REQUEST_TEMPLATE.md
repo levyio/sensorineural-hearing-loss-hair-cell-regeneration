@@ -1,5 +1,7 @@
 ## Scope and related issue
 
+Include `Refs #NUMBER` with the task number, the starting commit and a proposed next step. Keep the issue open until reviewed.
+
 ## Evidence, uncertainty and checks performed
 
 Include failures, sources, AI assistance, conflicts, remaining questions and independent checks requested.

@@ -1,5 +1,7 @@
 # Collaboration protocol
 
+[Choose once, scheduled help or reading](START.md) · [See the live queue](PROGRESS.md)
+
 Anyone can suggest a change. No academic affiliation or programming experience is required. English and French are welcome. Use the same process for positive, negative and inconclusive results.
 
 ## 1. Start with one question
@@ -10,7 +12,7 @@ Do not post patient records, scans, personal hearing tests, contact details, rec
 
 ## 2. Coordinate before splitting work
 
-A maintainer links related issues, records scope and names a volunteer coordinator. Contributors may claim a small task in a comment. List the intended output and any dependencies. Use separate branches for independent questions. Coordinate edits to shared files in the issue. If work pauses, post a short handover so another person can continue.
+A maintainer links related issues, records scope and names a volunteer coordinator. Use [the claim rules](PROGRESS.md#how-the-queue-works). Put `/claim` on the first line of a new comment for a 48-hour reservation or `/release` to hand back your task. Check for an earlier claim before working. A private draft is welcome without a public reservation. List the intended output and any dependencies. Use separate branches for independent questions. Coordinate edits to shared files in the issue. If work pauses, post a short handover so another person can continue.
 
 - People with lived experience can explain which everyday outcome matters, test readability of public materials or flag an assumption. Personal medical details are unnecessary.
 - Researchers can check a primary source, add a null result or distinguish an animal outcome from a clinical endpoint.

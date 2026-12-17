@@ -1,5 +1,11 @@
 # Surdité de perception | Recherche sur la régénération des cellules ciliées
 
+**Envie de participer ?** [Une fois](START.md#one-contribution) · [Régulièrement](START.md#scheduled-contributions) · [Lire seulement](#le-projet)
+
+[Suivi des tâches](PROGRESS.md) · Après téléchargement, ouvrez **START.html** et choisissez **Français**. Rien ne sera programmé sans votre accord.
+
+## Le projet
+
 [English](README.md) · [Sources](EVIDENCE.md)
 
 Nous examinons les recherches sur le remplacement des cellules ciliées de la cochlée, notamment après une perte auditive associée au bruit ou à l’âge. Une amélioration doit aussi avoir un sens dans la vie quotidienne, par exemple pour comprendre la parole dans le bruit.
