@@ -1,10 +1,18 @@
 # Sensorineural hearing loss | Hair cell regeneration research
 
+**What would count as meaningful hearing improvement if lost inner-ear hair cells could be replaced?**
+
+**Starting thesis.** A change in hearing thresholds may tell only part of the story. Measures chosen by people affected, such as understanding speech in noise, could reveal different outcomes.
+
+[Open the project page](https://open-effort.wavy-pig-4131.chatgpt.site/#project/hearing) · [See the Open Effort directory](https://open-effort.wavy-pig-4131.chatgpt.site/)
+
 **Would you like to help?** [Contribute once](START.md#one-contribution) · [Set up a schedule](START.md#scheduled-contributions) · [Just read](#about-the-project)
 
-[Progress map](PROGRESS.md) · [Open Effort directory](https://github.com/levyio/open-effort) · After downloading, open **START.html** for the three choices. Nothing is scheduled by default.
+[Progress map](PROGRESS.md) · After downloading, open **START.html** for the three choices. Nothing is scheduled by default.
 
 [Français](FR.md) · [How to contribute](CONTRIBUTING.md) · [Evidence](EVIDENCE.md) · [Patents and open access](PATENTS.md)
+
+[Explore another direction](https://github.com/levyio/sensorineural-hearing-loss-hair-cell-regeneration/issues/new?template=branch.md) · [Discussion and public priority vote](https://github.com/levyio/open-effort/issues/3)
 
 ## About the project
 

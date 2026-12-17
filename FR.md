@@ -1,5 +1,9 @@
 # Surdité de perception | Recherche sur la régénération des cellules ciliées
 
+**Que serait une amélioration utile si les cellules ciliées perdues pouvaient être remplacées ?**
+
+**Hypothèse de départ.** Des critères choisis par les personnes concernées, comme comprendre la parole dans le bruit, pourraient compléter les seuils auditifs.
+
 **Envie de participer ?** [Une fois](START.md#one-contribution) · [Régulièrement](START.md#scheduled-contributions) · [Lire seulement](#le-projet)
 
 [Suivi des tâches](PROGRESS.md) · Après téléchargement, ouvrez **START.html** et choisissez **Français**. Rien ne sera programmé sans votre accord.

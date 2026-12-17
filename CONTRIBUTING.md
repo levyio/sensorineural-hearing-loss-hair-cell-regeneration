@@ -6,6 +6,8 @@ Anyone can suggest a change. No academic affiliation or programming experience i
 
 ## 1. Start with one question
 
+[Explore another direction](https://github.com/levyio/sensorineural-hearing-loss-hair-cell-regeneration/issues/new?template=branch.md). You can challenge the starting thesis, propose a different question or pursue an independent fork without the author’s agreement. Link the parent question and preserve dissent.
+
 Search existing issues. Open a proposal, a correction or an accessibility report. A few sentences in plain language are enough. State the task, the obstacle and what would count as an improvement. You may use a pseudonym. Please keep discussion focused on the work and treat contributors respectfully.
 
 Do not post patient records, scans, personal hearing tests, contact details, recognisable images or private case histories. Use public aggregate results or invented examples clearly marked synthetic. Do not recruit participants or offer personal treatment advice here. If private information is exposed, use the platform's reporting and removal process without copying it.
